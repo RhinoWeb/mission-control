@@ -197,13 +197,14 @@
         }
       ],
       "priority": "medium",
-      "createdAt": "2026-01-23T09:00:00Z"
+      "createdAt": "2026-01-23T09:00:00Z",
+      "sortOrder": 0
     },
     {
       "id": "task_006",
       "title": "Write Q1 blog post",
       "description": "Industry trends article for company blog, target 1500 words",
-      "status": "review",
+      "status": "in_progress",
       "project": "growth",
       "tags": [
         "growth",
@@ -235,7 +236,7 @@
       "createdAt": "2026-01-21T10:00:00Z",
       "processingStartedAt": null,
       "processing": null,
-      "sortOrder": 1
+      "sortOrder": 0
     },
     {
       "id": "task_007",
@@ -265,7 +266,8 @@
         }
       ],
       "priority": "low",
-      "createdAt": "2026-01-26T15:00:00Z"
+      "createdAt": "2026-01-26T15:00:00Z",
+      "sortOrder": 0
     },
     {
       "id": "task_008",
@@ -467,6 +469,14 @@
       "type": "moved",
       "actor": "RhinoWeb",
       "task": "Write Q1 blog post",
+      "from": "review",
+      "to": "in_progress",
+      "time": "just now"
+    },
+    {
+      "type": "moved",
+      "actor": "RhinoWeb",
+      "task": "Write Q1 blog post",
       "from": "in_progress",
       "to": "review",
       "time": "just now"
@@ -506,5 +516,5 @@
       "time": "3 days ago"
     }
   ],
-  "lastUpdated": "2026-03-02T08:26:02.021Z"
+  "lastUpdated": "2026-03-02T08:26:08.652Z"
 }
