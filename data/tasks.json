@@ -201,44 +201,6 @@
       "sortOrder": 0
     },
     {
-      "id": "task_006",
-      "title": "Write Q1 blog post",
-      "description": "Industry trends article for company blog, target 1500 words",
-      "status": "in_progress",
-      "project": "growth",
-      "tags": [
-        "growth",
-        "content"
-      ],
-      "subtasks": [
-        {
-          "id": "sub_001",
-          "title": "Outline key points",
-          "done": true
-        },
-        {
-          "id": "sub_002",
-          "title": "Write first draft",
-          "done": true
-        },
-        {
-          "id": "sub_003",
-          "title": "Add visuals and examples",
-          "done": false
-        },
-        {
-          "id": "sub_004",
-          "title": "SEO optimization",
-          "done": false
-        }
-      ],
-      "priority": "medium",
-      "createdAt": "2026-01-21T10:00:00Z",
-      "processingStartedAt": null,
-      "processing": null,
-      "sortOrder": 0
-    },
-    {
       "id": "task_007",
       "title": "Organize home office",
       "description": "Declutter desk, improve cable management, add plants",
@@ -516,5 +478,5 @@
       "time": "3 days ago"
     }
   ],
-  "lastUpdated": "2026-03-02T08:26:08.652Z"
+  "lastUpdated": "2026-03-02T08:26:14.065Z"
 }
