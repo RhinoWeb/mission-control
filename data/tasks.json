@@ -54,7 +54,7 @@
       "id": "task_001",
       "title": "Redesign landing page",
       "description": "Modern refresh with improved conversion focus and mobile-first approach",
-      "status": "backlog",
+      "status": "in_progress",
       "project": "design",
       "tags": [
         "design",
@@ -83,7 +83,8 @@
         }
       ],
       "priority": "high",
-      "createdAt": "2026-01-20T10:00:00Z"
+      "createdAt": "2026-01-20T10:00:00Z",
+      "sortOrder": 0
     },
     {
       "id": "task_002",
@@ -430,6 +431,14 @@
     {
       "type": "moved",
       "actor": "RhinoWeb",
+      "task": "Redesign landing page",
+      "from": "backlog",
+      "to": "in_progress",
+      "time": "just now"
+    },
+    {
+      "type": "moved",
+      "actor": "RhinoWeb",
       "task": "Write Q1 blog post",
       "from": "review",
       "to": "in_progress",
@@ -478,5 +487,5 @@
       "time": "3 days ago"
     }
   ],
-  "lastUpdated": "2026-03-02T08:26:14.065Z"
+  "lastUpdated": "2026-03-03T09:33:57.835Z"
 }
