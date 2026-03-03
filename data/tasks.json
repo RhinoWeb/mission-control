@@ -205,7 +205,7 @@
       "id": "task_007",
       "title": "Organize home office",
       "description": "Declutter desk, improve cable management, add plants",
-      "status": "in_progress",
+      "status": "done",
       "project": "personal",
       "tags": [
         "personal",
@@ -225,7 +225,7 @@
         {
           "id": "sub_003",
           "title": "Buy desk plant",
-          "done": false
+          "done": true
         }
       ],
       "priority": "low",
@@ -487,5 +487,5 @@
       "time": "3 days ago"
     }
   ],
-  "lastUpdated": "2026-03-03T09:33:57.835Z"
+  "lastUpdated": "2026-03-03T09:34:08.232Z"
 }
